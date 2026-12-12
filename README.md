@@ -1,2 +1,5 @@
 # quiz-management-Laravel
-new repo
+This is my first git Repository.
+<br>
+
+Author  - Suraj
